@@ -43,6 +43,10 @@ SSH-BruteForce-Detector/
 │   └── auth.log
 │
 ├── reports/
+│   └── report.json
+│
+├── screenshots/
+│   └── console_output.png
 │
 ├── requirements.txt
 ├── README.md
