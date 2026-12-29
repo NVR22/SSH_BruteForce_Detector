@@ -1,0 +1,10 @@
+
+Dec 29 10:15:01 ubuntu sshd[1200]: Failed password for root from 192.168.3.50 port 54321 ssh2
+Dec 29 10:15:03 ubuntu sshd[1200]: Failed password for root from 192.168.3.50 port 54322 ssh2
+Dec 29 10:15:05 ubuntu sshd[1200]: Failed password for admin from 192.168.3.50 port 54323 ssh2
+Dec 29 10:15:08 ubuntu sshd[1200]: Failed password for root from 192.168.3.50 port 54324 ssh2
+Dec 29 10:15:10 ubuntu sshd[1200]: Failed password for user from 192.168.3.50 port 54325 ssh2
+Dec 29 10:15:15 ubuntu sshd[1200]: Failed password for root from 192.168.3.50 port 54326 ssh2
+Dec 29 10:16:01 ubuntu sshd[1201]: Accepted password for ubuntu from 192.168.3.50 port 54327 ssh2
+Dec 29 10:16:05 ubuntu sshd[1201]: Invalid user hacker from 192.168.3.50 port 54328
+Dec 29 10:16:08 ubuntu sshd[1201]: Failed password for invalid user hacker from 192.168.3.50 port 54329 ssh2
